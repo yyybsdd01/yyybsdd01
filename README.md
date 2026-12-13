@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Contribution Snake
+
+![Contribution snake animation for yyybsdd01](https://raw.githubusercontent.com/yyybsdd01/yyybsdd01/output/github-contribution-grid-snake.svg)
